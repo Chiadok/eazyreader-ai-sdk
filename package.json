@@ -1,0 +1,74 @@
+{
+  "name": "@eazyreader/ai-sdk",
+  "version": "0.1.1",
+  "description": "Vercel AI SDK tools that show long Markdown in a reading view and make Open in EazyReader links. Hosted MCP, no API key. ESM, Node 22 or later.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "homepage": "https://eazyreader.ai/agents/ai-sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chiadok/eazyreader-ai-sdk.git"
+  },
+  "keywords": [
+    "eazyreader",
+    "eazyread",
+    "ai-sdk",
+    "vercel-ai-sdk",
+    "ai-sdk-tools",
+    "ai-sdk-tool",
+    "ai-agents",
+    "tool-calling",
+    "mcp",
+    "model-context-protocol",
+    "markdown",
+    "markdown-reader",
+    "markdown-viewer",
+    "agents"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "ai": "^7.0.0",
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ai": "^7.0.186",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0",
+    "zod": "^4.1.8"
+  },
+  "bugs": {
+    "url": "https://github.com/Chiadok/eazyreader-ai-sdk/issues"
+  }
+}
