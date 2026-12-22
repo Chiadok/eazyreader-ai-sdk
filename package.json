@@ -1,6 +1,6 @@
 {
   "name": "@eazyreader/ai-sdk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Vercel AI SDK tools that show long Markdown in a reading view and make Open in EazyReader links. Hosted MCP, no API key. ESM, Node 22 or later.",
   "type": "module",
   "license": "MIT",
